@@ -1,0 +1,6 @@
+{
+  "name": "Phone Smash Lab 3D",
+  "description": "3D-симулятор краш-тестов смартфонов в технологической лаборатории FLUX: молоток, пресс, горелка, шокер, дроп-тест и физика возгорания батареи.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
